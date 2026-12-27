@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<!-- NuGet Package Metadata -->
+		<PackageId>kumar.santosh</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Santosh Kumar</Authors>
+		<Description>dotnet ef core generic repository</Description>
+		<PackageTags>efcore respository</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<RepositoryUrl>https://github.com/KumarSantosh22/App.Repository</RepositoryUrl>
+		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
+	</ItemGroup>
+
+</Project>
