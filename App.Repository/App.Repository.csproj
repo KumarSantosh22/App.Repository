@@ -6,14 +6,18 @@
 		<Nullable>enable</Nullable>
 
 		<!-- NuGet Package Metadata -->
-		<PackageId>kumar.santosh</PackageId>
+		<PackageId>App.Repository</PackageId>
 		<Version>1.0.0</Version>
 		<Authors>Santosh Kumar</Authors>
 		<Description>dotnet ef core generic repository</Description>
 		<PackageTags>efcore respository</PackageTags>
-		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<RepositoryUrl>https://github.com/KumarSantosh22/App.Repository</RepositoryUrl>
+		
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageLicenseFile>LICENCE.txt</PackageLicenseFile>
+		
+		<NoWarn>$(NoWarn);1591</NoWarn>
 	</PropertyGroup>
 
 	<ItemGroup>
@@ -21,4 +25,8 @@
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<None Include="..\README.md" Pack="true" PackagePath="\" />
+		<None Include="..\LICENCE.txt" Pack="true" PackagePath="\" />
+	</ItemGroup>
 </Project>

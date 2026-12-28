@@ -17,6 +17,7 @@ namespace App.Repository.Repositories
         /// Check if any instance is already in DB
         /// </summary>
         /// <param name="expression"></param>
+        /// <param name="cancellationToken"></param>
         /// <returns></returns>
         Task<bool> AnyExistsAsync(Expression<Func<T, bool>> expression, CancellationToken cancellationToken=default);
     }
