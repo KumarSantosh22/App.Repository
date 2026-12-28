@@ -4,7 +4,6 @@
     <File Path=".gitignore" />
     <File Path="LICENCE.txt" />
     <File Path="publish.ps1" />
-    <File Path="README.md" />
   </Folder>
   <Project Path="App.Repository/App.Repository.csproj" />
 </Solution>
