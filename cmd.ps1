@@ -1,0 +1,1 @@
+dotnet pack App.Repository/App.Repository.csproj -c Release -o ./nupkgs
